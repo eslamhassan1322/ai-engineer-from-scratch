@@ -2,10 +2,11 @@
 
 المستودع ده فيه تنفيذ خطة الـ AI Engineer من الصفر، مرحلة مرحلة.
 
-المرحلة الأولى (Python من الداخل) خلصت، وكودها كله متجمّع في أرشيف واحد اسمه
-`ai-engineer-from-scratch-8327f78.tar.gz` في جذر المستودع. باقي المراحل لسه ما اتبنتش.
+المرحلة الأولى (Python من الداخل) خلصت: 42 ملف في 11 موضوع، و135 test كلهم بيعدّوا.
+كود المرحلة بيترفع على المستودع دلوقتي، وأول ما يوصل هتلاقيه في مجلد `stage1_python/` في الجذر.
+باقي المراحل لسه ما اتبنتش.
 
-## اللي جوه الأرشيف
+## اللي جوه المرحلة الأولى
 
 42 ملف في 11 موضوع. كل موضوع فيه تلات حاجات: شرح عربي للميكانيزم، كود Python مكتوب من الصفر،
 و test حقيقي بيقيس نتيجة معروفة مش بيقول "الكود اشتغل". المجموع 135 test، كلهم بيعدّوا.
@@ -25,16 +26,17 @@
 | 10 | Testing بـ pytest | fixtures، parametrize، monkeypatch، وعمل mini test runner بنفسك |
 | 11 | Performance و Profiling | عدّ العمليات بدل قياس الوقت، `cProfile`، `__slots__`، و`join` مقابل `+` |
 
-## إزاي تفك الأرشيف
+## إزاي تشغل الكود
+
+لما الكود يوصل، هتلاقي في جذر المستودع `stage1_python/` و `pyproject.toml` و `requirements-dev.txt`
+و `.gitignore`. نزّل المستودع عندك:
 
 ```bash
-tar -xzf ai-engineer-from-scratch-8327f78.tar.gz
+git clone https://github.com/eslamhassan1322/ai-engineer-from-scratch.git
+cd ai-engineer-from-scratch
 ```
 
-على Windows الأمر شغال زي ما هو في PowerShell أو CMD، لأن `tar` جزء من النظام من ويندوز 10.
-بعد الفك هتلاقي `stage1_python/` و `pyproject.toml` و `requirements-dev.txt` و `.gitignore`.
-
-الأرشيف ده git archive للـ commit اللي المرحلة اتقفلت عليه، يعني نفس شجرة المشروع بالظبط.
+لو مجلد `stage1_python/` لسه مش ظاهر في صفحة المستودع، يبقى الرفع لسه ما خلصش، حدّث الصفحة بعد شوية.
 
 ## تشغيل الاختبارات
 
@@ -76,7 +78,7 @@ python -m pytest stage1_python/01_data_model_and_mutability -v
 
 | # | المرحلة | الحالة |
 |---|---------|--------|
-| 1 | Python: اللغة من الداخل | ✅ مكتملة، في الأرشيف |
+| 1 | Python: اللغة من الداخل | ✅ مكتملة، الكود بيترفع |
 | 2 | Git و GitHub | ⬜ لم تبدأ |
 | 3 | SQL و قواعد البيانات | ⬜ لم تبدأ |
 | 4 | Data Analysis | ⬜ لم تبدأ |
